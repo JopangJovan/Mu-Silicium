@@ -2800,8 +2800,8 @@
 | Barometer Sensor      |             | ❌    |
 | Geomagnetic Sensor    |             | ❌    |
 | Fingerprint Sensor    |             | ❌    |
-| Hall Sensor           |             | ❌    |
-| Gravity Sensor        |             | ❌    |
+| Hall Sensor           |             | ✅    |
+| Gravity Sensor        |             | ✅    |
 | NFC Sensor            |             | ❌    |
 | Temperature Sensor    |             | ❌    |
 | Battery               |             | ❌    |
@@ -3208,15 +3208,15 @@
 | Proximity Sensor      |             | ❌    |
 | Light Sensor          |             | ✅    |
 | Accelerometer Sensor  |             | ✅    |
-| Compass Sensor        |             | ❌    |
+| Compass Sensor        |             | ✅    |
 | Gyroscope Sensor      |             | ✅    |
 | Barometer Sensor      |             | ✅    |
 | Geomagnetic Sensor    |             | ✅    |
 | Fingerprint Sensor    |             | ❌    |
-| Hall Sensor           |             | ❌    |
-| Gravity Sensor        |             | ❌    |
+| Hall Sensor           |             | ✅    |
+| Gravity Sensor        |             | ✅    |
 | NFC Sensor            |             | ❌    |
-| Temperature Sensor    |             | ❌    |
+| Temperature Sensor    |             | ✅    |
 | Battery               |             | ✅    |
 | USB Host Mode         |             | ✅    |
 | USB Device Mode       |             | ✅    |
@@ -3229,11 +3229,11 @@
 | GPS                   |             | ❌    |
 | Speakers              |             | ✅    |
 | Microphone            |             | ❌    |
-| GPU                   |             | ❌    |
+| GPU                   |             | ✅    |
 | Camera                |             | ❌    |
 | Mobile Data           |             | ❌    |
 | Display               |             | ✅    |
-| Vibration             |             | ❌    |
+| Vibration             |             | ✅    |
 
 </td></tr>
 </table>
