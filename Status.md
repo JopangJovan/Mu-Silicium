@@ -3228,12 +3228,12 @@
 | Bluetooth             |             | ✅    |
 | GPS                   |             | ❌    |
 | Speakers              |             | ✅    |
-| Microphone            | May crackle | ⚠️    |
+| Microphone            |             | ✅    |
 | GPU                   |             | ✅    |
 | Camera                |             | ❌    |
 | Mobile Data           |             | ❌    |
 | Display               |             | ✅    |
-| Vibration             | No feedback when touching or typing | ⚠️    |
+| Vibration             |             | ✅    |
 
 </td></tr>
 </table>
