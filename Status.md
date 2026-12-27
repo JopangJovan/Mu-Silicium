@@ -3233,7 +3233,7 @@
 | Camera                |             | ❌    |
 | Mobile Data           |             | ❌    |
 | Display               |             | ✅    |
-| Vibration             |             | ✅    |
+| Vibration             | No feedback when touching or typing | ⚠️    |
 
 </td></tr>
 </table>
