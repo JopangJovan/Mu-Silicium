@@ -3228,7 +3228,7 @@
 | Bluetooth             |             | ✅    |
 | GPS                   |             | ❌    |
 | Speakers              |             | ✅    |
-| Microphone            |             | ❌    |
+| Microphone            | May crackle | ⚠️    |
 | GPU                   |             | ✅    |
 | Camera                |             | ❌    |
 | Mobile Data           |             | ❌    |
