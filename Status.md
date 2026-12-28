@@ -3205,7 +3205,7 @@
 |:----------------------|:------------|:-----:|
 | Internal Storage      |             | ✅    |
 | Side Buttons          |             | ✅    |
-| Proximity Sensor      |             | ❌    |
+| Proximity Sensor      | Untested    | ⚠️    |
 | Light Sensor          |             | ✅    |
 | Accelerometer Sensor  |             | ✅    |
 | Compass Sensor        |             | ✅    |
