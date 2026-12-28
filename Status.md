@@ -3201,64 +3201,39 @@
 > [!IMPORTANT]
 > Needs [Windows Drivers](https://github.com/JopangJovan/windows_oem_xiaomi_umi).
 
-| Feature                | Notes | Status |
-|:-----------------------|:------|:------:|
-| ⌨️ Side buttons        |       | ✅ |
-| ♋ Cellular Calls       |       | ❌ |
-| ♋ Cellular Data        |       | ❌ |
-| ♋ Cellular Texts       |       | ❌ |
-| ♋ Wifi                 |       | ✅ |
-| 📦 UFS                  |       | ✅ |
-| 🔵 Bluetooth            |       | ✅ |
-| 🎆 GPU                  |       | ✅ |
-| 🔋 Battery              |       | ✅ |
-| 📌 GPS                  |       | ❌ |
-| 🪵 USB                  |       | ✅ |
-| 🔊 Audio                |       | ✅ |
-| 🧭 Sensor               |       | ✅ |
-| 🛡️ TPM                 |       | ❌ |
-| 👆 Touch                |       | ✅ |
-| 🔌 Charge               |       | ✅ |
-| 📳 Vibration motor      |       | ✅ |
-| 🔦 LED                  |       | ❌ |
-| 📸 Camera Flash         |       | ❌ |
-| 🏷️ NFC                 |       | ❌ |
-| 📸 Camera               |       | ❌ |
-| 🧬 Fingerprint scanner  |       | ❌ |
-
-#### Detailed status
-
-##### 🔊 Audio
-
-| Feature                 | Notes                                                     | Status |
-|:------------------------|:----------------------------------------------------------|:------:|
-| 🔉 Audio Speaker         |                                                           | ✅ |
-| 🔉 Handset Speaker       |                                                           | ✅ |
-| 🔉 AUX                   | No headphone jack on this phone                           | ❌ |
-| 🎙️ Internal Top Mic     | One of the two microphones works, not known yet which one | ❔ |
-| 🎙️ Internal Bottom Mic  | One of the two microphones works, not known yet which one | ❔ |
-
-##### 🧭 Sensors
-
-| Feature          | Notes    | Status |
-|:-----------------|:---------|:------:|
-| 🧭 Accelerometer  |          | ✅ |
-| 🧭 Gyroscope      |          | ✅ |
-| 🧭 Light sensor   |          | ✅ |
-| 🧭 Magnetometer   |          | ✅ |
-| 🧭 Proximity      | Untested | ⚠️ |
-| 🧭 Compass        |          | ✅ |
-| 🧭 Gravity        |          | ✅ |
-| 🧭 Barometer      |          | ✅ |
-| 🧭 Hall           |          | ✅ |
-| 🧭 Temperature    |          | ✅ |
-
-##### 🎆 GPU
-
-| Feature               | Notes | Status |
-|:----------------------|:------|:------:|
-| 📲 Brightness control  |       | ✅ |
-| 🎆 X64 simulation      |       | ✅ |
+| Feature               | Description | State |
+|:----------------------|:------------|:-----:|
+| Internal Storage      |             | ✅    |
+| Side Buttons          |             | ✅    |
+| Proximity Sensor      | Untested    | ⚠️    |
+| Light Sensor          |             | ✅    |
+| Accelerometer Sensor  |             | ✅    |
+| Compass Sensor        |             | ✅    |
+| Gyroscope Sensor      |             | ✅    |
+| Barometer Sensor      |             | ✅    |
+| Geomagnetic Sensor    |             | ✅    |
+| Fingerprint Sensor    |             | ❌    |
+| Hall Sensor           |             | ✅    |
+| Gravity Sensor        |             | ✅    |
+| NFC Sensor            |             | ❌    |
+| Temperature Sensor    |             | ✅    |
+| Battery               |             | ✅    |
+| USB Host Mode         |             | ✅    |
+| USB Device Mode       |             | ✅    |
+| USB Power Delivery    |             | ❌    |
+| Charging              |             | ✅    |
+| WLAN                  |             | ✅    |
+| CPU                   |             | ✅    |
+| Touchscreen           |             | ✅    |
+| Bluetooth             |             | ✅    |
+| GPS                   |             | ❌    |
+| Speakers              |             | ✅    |
+| Microphone            |             | ✅    |
+| GPU                   |             | ✅    |
+| Camera                |             | ❌    |
+| Mobile Data           |             | ❌    |
+| Display               |             | ✅    |
+| Vibration             |             | ✅    |
 
 </td></tr>
 </table>
