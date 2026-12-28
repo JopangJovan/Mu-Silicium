@@ -44,6 +44,7 @@ AllowTouchDma (IN UINT32 Sid)
   UINT32   Free   = MAX_UINT32;
   UINT32   Index, Smr, Cb;
   UINT32   CbBase = 0;
+  UINT32   Shared = MAX_UINT32;
 
   for (Index = 0; Index < 256; Index++) {
     Used[Index] = FALSE;
@@ -56,9 +57,22 @@ AllowTouchDma (IN UINT32 Sid)
       if (((Smr ^ Sid) & 0x7FFF & ~(Smr >> 16)) == 0) {
         return;   /* already there */
       }
+      if (Smr == (BIT31 | QUP1_GPI_SID) || Smr == (BIT31 | QUP1_SE_SID)) {
+        Shared = MmioRead32 (APPS_SMMU + 0xC00 + 4 * Index) & 0xFF;
+      }
     } else if (Free == MAX_UINT32) {
       Free = Index;
     }
+  }
+
+  /* Both touch streams use one context: the numbers from 0xA up belong to video (qcsmmu8250.sys does not start if one of
+     them is taken), and below that touch, modem, Wi-Fi and display need one each. */
+  if (Shared != MAX_UINT32 && Free != MAX_UINT32) {
+    MmioWrite32 (APPS_SMMU + 0xC00 + 4 * Free, Shared);
+    ArmDataSynchronizationBarrier ();
+    MmioWrite32 (APPS_SMMU + 0x800 + 4 * Free, BIT31 | Sid);
+    ArmDataSynchronizationBarrier ();
+    return;
   }
 
   for (Cb = 0; Cb < NumCb; Cb++) {
