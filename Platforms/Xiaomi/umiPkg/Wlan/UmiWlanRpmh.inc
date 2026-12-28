@@ -415,7 +415,8 @@ EnableWlanRails (VOID)
     { 0x61706d73, '4', 1800 }, { 0x61706d73, '6', 950 },
     { 0x66706d73, '2', 950 }, { 0x61706d73, '5', 1900 },
     { 0x63706d73, '8', 1350 }, { 0x616f646c, '9', 1200 },
-    { 0x616f646c, '5', 880 }
+    { 0x616f646c, '5', 880 },
+    { 0x636f646c, '1', 1800 } /* ldoc1 (PM8150A L1): FTS521 touch VDDIO 1.8V */
   };
   UINT32 Address[ARRAY_SIZE (Rails)];
   EFI_STATUS Status;

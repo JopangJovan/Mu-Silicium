@@ -77,6 +77,11 @@
   #
   # ACPI Tables
   #
-  umi/AcpiTables.inf
+  umiPkg/Acpi/AcpiTables.inf
 
   umiPkg/Wlan/UmiWlan.inf
+
+  #
+  # I2C clocks and pins for Windows
+  #
+  umiPkg/UmiBusDxe/UmiBusDxe.inf
