@@ -3205,7 +3205,7 @@
 |:----------------------|:------------|:-----:|
 | Internal Storage      |             | ✅    |
 | Side Buttons          |             | ✅    |
-| Proximity Sensor      | Untested    | ⚠️    |
+| Proximity Sensor      |             | ✅    |
 | Light Sensor          |             | ✅    |
 | Accelerometer Sensor  |             | ✅    |
 | Compass Sensor        |             | ✅    |
@@ -3215,23 +3215,24 @@
 | Fingerprint Sensor    |             | ❌    |
 | Hall Sensor           |             | ✅    |
 | Gravity Sensor        |             | ✅    |
-| NFC Sensor            |             | ❌    |
+| NFC Sensor            |             | ✅    |
 | Temperature Sensor    |             | ✅    |
 | Battery               |             | ✅    |
 | USB Host Mode         |             | ✅    |
 | USB Device Mode       |             | ✅    |
-| USB Power Delivery    |             | ❌    |
+| USB Power Delivery    | 9 V untested | ⚠️   |
 | Charging              |             | ✅    |
 | WLAN                  |             | ✅    |
 | CPU                   |             | ✅    |
 | Touchscreen           |             | ✅    |
 | Bluetooth             |             | ✅    |
-| GPS                   |             | ❌    |
+| GPS                   |             | ✅    |
 | Speakers              |             | ✅    |
 | Microphone            |             | ✅    |
 | GPU                   |             | ✅    |
+| Flashlight            |             | ✅    |
 | Camera                |             | ❌    |
-| Mobile Data           |             | ❌    |
+| Mobile Data           |             | ✅    |
 | Display               |             | ✅    |
 | Vibration             |             | ✅    |
 
