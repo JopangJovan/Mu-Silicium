@@ -1,6 +1,7 @@
 /** @file
   Xiaomi Mi 10 (umi): switches on the clocks and pins of the I2C connections that Windows uses through Qualcomm's qci2c
-  (QUPv3 wrapper 1: serial engine 3 = i2c@a8c000 vibration, serial engine 5 = i2c@a94000 touch).
+  (QUPv3 wrapper 1: serial engine 3 = i2c@a8c000 vibration, serial engine 5 = i2c@a94000 touch;
+  wrapper 0: serial engine 1 = i2c@984000 NFC).
 
   The firmware leaves the wrapper's register clock (s_ahb) off, and the first access of qci2c would be a bus error.
   Offsets and bits: Linux gcc-sm8250.c (GCC_APCS_CLOCK_BRANCH_ENA_VOTE_1) and the Mi 10 device tree.
@@ -20,6 +21,13 @@
 #define   QUP1_S_AHB      BIT21
 #define   QUP1_S3         BIT25
 #define   QUP1_S5         BIT27
+#define   QUP0_M_AHB      BIT6
+#define   QUP0_S_AHB      BIT7
+#define   QUP0_CORE       BIT8
+#define   QUP0_CORE_2X    BIT9
+#define   QUP0_S1         BIT11
+#define TLMM_NORTH        0x0F900000U
+#define   PIN_CFG_N(n)    (TLMM_NORTH + (n) * 0x1000U)
 #define TLMM_SOUTH        0x0F500000U
 #define   PIN_CFG(n)      (TLMM_SOUTH + (n) * 0x1000U)
 #define   FUNC_QUP        (1U << 2)      /* function 1, 2 mA, no pull */
@@ -101,8 +109,11 @@ AllowTouchDma (IN UINT32 Sid)
 STATIC VOID
 BusOn (VOID)
 {
-  MmioOr32 (GCC_VOTE_1, QUP1_CORE_2X | QUP1_CORE | QUP1_M_AHB | QUP1_S_AHB | QUP1_S3 | QUP1_S5);
+  MmioOr32 (GCC_VOTE_1, QUP1_CORE_2X | QUP1_CORE | QUP1_M_AHB | QUP1_S_AHB | QUP1_S3 | QUP1_S5 |
+                           QUP0_CORE_2X | QUP0_CORE | QUP0_M_AHB | QUP0_S_AHB | QUP0_S1);
   ArmDataSynchronizationBarrier ();
+  MmioWrite32 (PIN_CFG_N (4), FUNC_QUP);  /* NFC SDA */
+  MmioWrite32 (PIN_CFG_N (5), FUNC_QUP);  /* NFC SCL */
   MmioWrite32 (PIN_CFG (60), FUNC_QUP);   /* vibration SDA */
   MmioWrite32 (PIN_CFG (61), FUNC_QUP);   /* vibration SCL */
   MmioWrite32 (PIN_CFG (36), FUNC_QUP);   /* touch SDA */
