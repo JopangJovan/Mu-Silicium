@@ -26,6 +26,7 @@
 #define   QUP0_CORE       BIT8
 #define   QUP0_CORE_2X    BIT9
 #define   QUP0_S1         BIT11
+#define   QUP0_S2         BIT12
 #define TLMM_NORTH        0x0F900000U
 #define   PIN_CFG_N(n)    (TLMM_NORTH + (n) * 0x1000U)
 #define TLMM_SOUTH        0x0F500000U
@@ -110,7 +111,7 @@ STATIC VOID
 BusOn (VOID)
 {
   MmioOr32 (GCC_VOTE_1, QUP1_CORE_2X | QUP1_CORE | QUP1_M_AHB | QUP1_S_AHB | QUP1_S3 | QUP1_S5 |
-                           QUP0_CORE_2X | QUP0_CORE | QUP0_M_AHB | QUP0_S_AHB | QUP0_S1);
+                           QUP0_CORE_2X | QUP0_CORE | QUP0_M_AHB | QUP0_S_AHB | QUP0_S1 | QUP0_S2);
   ArmDataSynchronizationBarrier ();
   MmioWrite32 (PIN_CFG_N (4), FUNC_QUP);  /* NFC SDA */
   MmioWrite32 (PIN_CFG_N (5), FUNC_QUP);  /* NFC SCL */
