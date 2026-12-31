@@ -85,4 +85,5 @@
   # I2C clocks and pins for Windows
   #
   umiPkg/UmiBusDxe/UmiBusDxe.inf
+  umiPkg/UmiCamDxe/UmiCamDxe.inf
   umiPkg/UmiModemDxe/UmiModemDxe.inf

@@ -36,6 +36,8 @@
 #define APPS_SMMU         0x15000000U
 #define   QUP1_GPI_SID    0x56U          /* iommus of gpi-dma@a00000 */
 #define QUP1_SE_SID        0x43U          /* the data buffers: fetched by the wrapper itself */
+/* SMR id with mask: Android's msm_cam_smmu_ife streams (0x800/1, 0x840/1, each also with 0x400 set) */
+#define CAMERA_SID(n)      ((0x0400U << 16) | (n))
 
 STATIC EFI_EVENT  mExitEvent;
 
@@ -122,6 +124,12 @@ BusOn (VOID)
   ArmDataSynchronizationBarrier ();
   AllowTouchDma (QUP1_GPI_SID);   /* command and event rings */
   AllowTouchDma (QUP1_SE_SID);    /* data */
+  AllowTouchDma (CAMERA_SID (0x800));   /* 0x800, 0xC00: camera front ends, translation-off context */
+  AllowTouchDma (CAMERA_SID (0x840));   /* 0x840, 0xC40 */
+  AllowTouchDma (0x801);                /* the odd streams, one by one */
+  AllowTouchDma (0xC01);
+  AllowTouchDma (0x841);
+  AllowTouchDma (0xC41);
 }
 
 STATIC VOID EFIAPI

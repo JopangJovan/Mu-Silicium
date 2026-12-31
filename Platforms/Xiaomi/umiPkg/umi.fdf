@@ -95,6 +95,7 @@ READ_LOCK_STATUS   = TRUE
   INF MdeModulePkg/Universal/Acpi/AcpiPlatformDxe/AcpiPlatformDxe.inf
   INF RuleOverride = ACPITABLE umiPkg/Acpi/AcpiTables.inf
   INF umiPkg/UmiBusDxe/UmiBusDxe.inf
+  INF umiPkg/UmiCamDxe/UmiCamDxe.inf
   INF umiPkg/UmiModemDxe/UmiModemDxe.inf
 
   # Device Tree
