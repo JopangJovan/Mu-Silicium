@@ -3220,8 +3220,8 @@
 | Battery               |             | ✅    |
 | USB Host Mode         |             | ✅    |
 | USB Device Mode       |             | ✅    |
-| USB Power Delivery    | 9 V untested | ⚠️   |
-| Charging              |             | ✅    |
+| USB Power Delivery    | Battery does not charge | ⚠️   |
+| Charging              | Not reliable | ⚠️    |
 | WLAN                  |             | ✅    |
 | CPU                   |             | ✅    |
 | Touchscreen           |             | ✅    |
@@ -3231,7 +3231,7 @@
 | Microphone            |             | ✅    |
 | GPU                   |             | ✅    |
 | Flashlight            |             | ✅    |
-| Camera                |             | ❌    |
+| Camera                | No telephoto, macro, depth | ⚠️    |
 | Mobile Data           |             | ✅    |
 | Display               |             | ✅    |
 | Vibration             |             | ✅    |
