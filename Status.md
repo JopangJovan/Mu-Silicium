@@ -3212,7 +3212,7 @@
 | Gyroscope Sensor      |             | ✅    |
 | Barometer Sensor      |             | ✅    |
 | Geomagnetic Sensor    |             | ✅    |
-| Fingerprint Sensor    |             | ❌    |
+| Fingerprint Sensor    | Partly      | ⚠️    |
 | Hall Sensor           |             | ✅    |
 | Gravity Sensor        |             | ✅    |
 | NFC Sensor            |             | ✅    |
